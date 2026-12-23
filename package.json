@@ -1,0 +1,8 @@
+{
+  "name": "strongmanai-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "PORT=3001 node dev-server.mjs"
+  }
+}
